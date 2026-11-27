@@ -1,6 +1,6 @@
 # WFX Hub
 
-![hOO.png](pic)
+![pic](hOO.png)
 
 WFX Hub ordnet andere Total-Commander-Dateisystemplugins in einer eigenen
 Root-Ebene und verschachtelten virtuellen Ordnern. Es lädt die Originale an
