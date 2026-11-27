@@ -1,6 +1,6 @@
 # WFX Hub
 
-Version **0.1.1**.
+![hOO.png](pic)
 
 WFX Hub ordnet andere Total-Commander-Dateisystemplugins in einer eigenen
 Root-Ebene und verschachtelten virtuellen Ordnern. Es lädt die Originale an
