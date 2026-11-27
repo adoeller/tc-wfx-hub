@@ -1,0 +1,73 @@
+; UTF-8. The language identifier comes from this filename: en.lng -> en.
+; Copy this file to a new BCP 47 language identifier to add a language.
+; Missing translations fall back to en.lng, then built-in English.
+[Language]
+Name=English
+
+[Strings]
+settings_entry=WFX Hub settings
+title=WFX Hub — Settings
+plugins=Available WFX plugins
+plugin=Plugin
+availability=Availability
+tc_registration=Registered in Total Commander
+language=Language
+theme=Appearance
+auto=Automatic
+light=Light
+dark=Dark
+refresh=Refresh
+ok=OK
+cancel=Cancel
+details=Selected plugin
+path32=32-bit plugin
+path64=64-bit plugin
+tc_ini=Total Commander main INI
+section_ini=WFX registration INI
+plugin_root=Plugin search folder
+not_registered=Not registered
+missing=Not available
+available=Available
+both=32-bit and 64-bit
+only32=32-bit only
+only64=64-bit only
+save_error=The settings could not be saved. No changes were applied.
+enable_error=The plugin could not be enabled. Check its availability and the virtual folder names.
+scan_error=The plugin folder could not be scanned.
+hierarchy_note=Enable the plugins you want to use. Arrange them with F7, F6 and drag-and-drop in the Total Commander panel. Newly found plugins are disabled.
+refresh_hint=Settings are applied only when you click OK.
+backend_error=The WFX plugin could not complete the operation.
+invalid_operation=This operation is not available in a virtual folder.
+confirm_title=WFX Hub
+yes=Yes
+no=No
+confirm_disable=Deactivate this WFX plugin? Its position will be kept.
+confirm_archive=Hide this virtual folder and its subfolders and deactivate the WFX plugins inside? The folder structure will be kept for reactivation.
+memory_error=Not enough memory to open the settings.
+window_error=The settings window could not be opened.
+unavailable_here=Unavailable for this version of Total Commander
+registered=Registered
+unregistered=Not registered
+discovery_origin=Registration source
+enabled=Enabled
+disabled=Disabled
+none=None
+folder_image_title=Folder image
+folder_image_intro=Choose a PNG image or select an icon from a library for this virtual folder.
+folder_image_source=Image or icon library
+folder_image_browse=Browse…
+folder_image_preview=Preview
+folder_image_icons=Icons in the library
+folder_image_reset=Restore default image
+folder_image_default=Default folder image
+folder_image_invalid=The image could not be opened. Choose a valid PNG image or an icon library.
+folder_image_png=Image file
+folder_image_library=Select an icon from the library.
+folder_image_current=Current folder image
+folder_image_missing=The saved image is unavailable. The default folder image is shown.
+folder_image_filter_png=PNG / ICO images
+folder_image_filter_library=Icon libraries
+folder_image_filter_all=All supported images
+folder_image_icon=Icon
+folder_image_apply_hint=The folder image changes only when you click OK.
+image_save_error=The folder image could not be saved. The previous image was kept.
